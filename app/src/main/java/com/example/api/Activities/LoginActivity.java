@@ -32,6 +32,7 @@ public class LoginActivity extends AppCompatActivity {
             startActivity(register);
         });
 
+        // Handle login button click
         login.setOnClickListener(view -> {
             Intent intent = new Intent(LoginActivity.this, HomeActivity.class);
             startActivity(intent);
